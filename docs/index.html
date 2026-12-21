@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find trading card sizes, sleeve fits, and toploader thickness limits for common TCG and sports cards.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://kando6370-wq.github.io/tcg-card-tools/">
+  <link rel="stylesheet" href="styles.css">
+  <title>TCG Card Tools: Sizes, Sleeves &amp; Toploaders</title>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"TCG Card Tools","applicationCategory":"ReferenceApplication","operatingSystem":"Any","url":"https://kando6370-wq.github.io/tcg-card-tools/","description":"A reference tool for trading card dimensions, sleeves, and toploaders."}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="TCG Card Tools home"><span class="brand-mark">TCG</span><span><strong>Card Tools</strong><small>sizes, sleeves &amp; holders</small></span></a>
+      <nav class="nav" aria-label="Primary navigation"><a href="#sizes">Card sizes</a><a href="#sleeves">Sleeves</a><a href="#toploaders">Toploaders</a><a href="#data">Data</a></nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <p class="eyebrow">A source-aware reference for collectors</p>
+        <h1>Find the right fit before you buy.</h1>
+        <p class="lede">Compare common trading card sizes, check sleeve fit, and filter toploaders by thickness. Measure unusual or valuable cards before making a purchase.</p>
+        <div class="hero-actions"><a class="button primary" href="#sizes">Start with card size</a><a class="button secondary" href="https://tcgcard.fun/card-identifier?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=tcg_card_tools">Identify a card from a photo</a></div>
+      </div>
+      <aside class="hero-note" aria-label="Important note"><span class="note-kicker">Use this as a reference</span><p>Nominal dimensions and accessory limits can vary by print, product line, and packaging. Every result links back to a source entry and shows its verification status.</p></aside>
+    </section>
+
+    <section id="sizes" class="section shell">
+      <div class="section-heading"><div><p class="eyebrow">01 / card dimensions</p><h2>Which card size do you have?</h2></div><p>Use a known category, or enter measured width and height to find close reference records.</p></div>
+      <div class="panel controls-grid">
+        <label>Search games or categories<input id="size-search" type="search" placeholder="Pokémon, sports, Yu-Gi-Oh!" autocomplete="off"></label>
+        <label>Measured width<input id="measured-width" type="number" min="0" step="0.1" placeholder="63.5"></label>
+        <label>Measured height<input id="measured-height" type="number" min="0" step="0.1" placeholder="88.9"></label>
+        <label>Unit<select id="dimension-unit"><option value="mm">Millimeters</option><option value="in">Inches</option></select></label>
+        <label>Tolerance<input id="dimension-tolerance" type="number" min="0" max="10" step="0.1" value="2"><span class="label-hint">mm</span></label>
+      </div>
+      <div id="size-status" class="status" role="status" aria-live="polite">Loading reference data…</div>
+      <div class="table-wrap"><table id="size-table"><caption class="sr-only">Trading card dimension references</caption><thead><tr><th>Reference</th><th>Games / categories</th><th>Dimensions</th><th>Sleeve class</th><th>Verification</th></tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <section id="sleeves" class="section tinted">
+      <div class="shell">
+        <div class="section-heading"><div><p class="eyebrow">02 / sleeve fit</p><h2>Choose a sleeve by fit</h2></div><p>A sleeve should match the card size without forcing the card into the opening.</p></div>
+        <div class="panel controls-grid two-up"><label>Card width<input id="sleeve-width" type="number" min="0" step="0.1" placeholder="63.5"></label><label>Card height<input id="sleeve-height" type="number" min="0" step="0.1" placeholder="88.9"></label></div>
+        <div id="sleeve-status" class="status" role="status" aria-live="polite">Enter measured dimensions to narrow the list.</div><div id="sleeve-cards" class="card-grid"></div>
+      </div>
+    </section>
+
+    <section id="toploaders" class="section shell">
+      <div class="section-heading"><div><p class="eyebrow">03 / holder thickness</p><h2>Filter toploaders by thickness</h2></div><p>Thickness matters more than card name. If you do not know the thickness, stop at a reference result and measure first.</p></div>
+      <div class="panel controls-grid two-up"><label>Card category<select id="toploader-card"><option value="">All standard cards</option></select></label><label>Measured thickness<input id="toploader-thickness" type="number" min="0" step="1" placeholder="35"><span class="label-hint">pt</span></label></div>
+      <div id="toploader-status" class="status" role="status" aria-live="polite">Enter thickness to see which reference categories remain eligible.</div><div id="toploader-cards" class="card-grid"></div>
+    </section>
+
+    <section id="data" class="section shell data-section">
+      <div class="section-heading"><div><p class="eyebrow">04 / open reference data</p><h2>Download and verify</h2></div><p>The JSON files are small, versioned, and usable without an API. Keep the source and verification fields when reusing them.</p></div>
+      <div class="data-actions"><a class="button primary" href="data/card-dimensions.json" download>Download card dimensions</a><a class="button secondary" href="data/accessories.json" download>Download accessories</a><a class="text-link" href="https://tcgcard.fun/ai-card-grading?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=tcg_card_tools">See photo pregrading on CardScanFox →</a></div>
+      <div class="source-note"><strong>Before you buy:</strong> verify the current manufacturer packaging, product line, and thickness limit. This project is a reference tool, not an official compatibility guarantee.</div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="shell footer-grid"><div><strong>TCG Card Tools</strong><p>Maintained by <a href="https://tcgcard.fun/?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=tcg_card_tools">CardScanFox</a>.</p></div><div><a href="https://github.com/kando6370-wq/tcg-card-tools">Source on GitHub</a><a href="https://github.com/kando6370-wq/tcg-card-tools/blob/main/CONTRIBUTING.md">Contribute</a></div><div><span>MIT code license</span><span>Reference data requires source review</span></div></div></footer>
+  <noscript><div class="noscript">This tool needs JavaScript to filter the reference tables. The source JSON files remain available for download.</div></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

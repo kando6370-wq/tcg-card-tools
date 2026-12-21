@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "updated": "2026-12-21",
+  "units": { "dimensions": "mm", "displayDimensions": "in", "thickness": "pt" },
+  "records": [
+    {
+      "id": "standard-tcg",
+      "label": "Standard TCG",
+      "games": ["Pokémon", "Magic: The Gathering", "One Piece", "Most standard TCG"],
+      "widthMm": 63.5,
+      "heightMm": 88.9,
+      "widthIn": 2.5,
+      "heightIn": 3.5,
+      "sleeveClass": "standard",
+      "verification": "reference",
+      "notes": "Common nominal size. Measure specialty, oversized, or unusually cut cards before buying accessories.",
+      "sources": [{ "label": "Dragon Shield product reference", "url": "https://www.dragonshield.com/" }]
+    },
+    {
+      "id": "japanese-tcg",
+      "label": "Japanese-size TCG",
+      "games": ["Yu-Gi-Oh!", "Cardfight!! Vanguard", "Other Japanese-size TCG"],
+      "widthMm": 59,
+      "heightMm": 86,
+      "widthIn": 2.32,
+      "heightIn": 3.39,
+      "sleeveClass": "japanese",
+      "verification": "reference",
+      "notes": "Common Japanese-size reference. Confirm the game and accessory series before purchasing.",
+      "sources": [{ "label": "Dragon Shield product reference", "url": "https://www.dragonshield.com/" }]
+    },
+    {
+      "id": "standard-sports",
+      "label": "Standard sports card",
+      "games": ["Baseball", "Basketball", "Football", "Hockey", "Most standard sports cards"],
+      "widthMm": 63.5,
+      "heightMm": 88.9,
+      "widthIn": 2.5,
+      "heightIn": 3.5,
+      "sleeveClass": "standard",
+      "verification": "reference",
+      "notes": "Common nominal size. Modern, vintage, memorabilia, and thick cards may require a different holder.",
+      "sources": [{ "label": "Ultra PRO standard holder reference", "url": "https://ultrapro.com/" }]
+    }
+  ]
+}

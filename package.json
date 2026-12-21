@@ -1,0 +1,9 @@
+{
+  "name": "tcg-card-tools",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A source-aware reference tool for trading card dimensions, sleeves, and toploaders.",
+  "scripts": { "test": "node scripts/validate-data.mjs", "validate": "node scripts/validate-data.mjs" },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

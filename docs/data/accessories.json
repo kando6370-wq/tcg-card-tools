@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "updated": "2026-12-21",
+  "records": [
+    {
+      "id": "standard-sleeve",
+      "kind": "sleeve",
+      "label": "Standard card sleeve",
+      "fitWidthMm": 63.5,
+      "fitHeightMm": 88.9,
+      "fitsCardIds": ["standard-tcg", "standard-sports"],
+      "verification": "reference",
+      "notes": "Choose a sleeve series whose stated fit matches the card and leaves room without bending the card.",
+      "sources": [{ "label": "Dragon Shield card sleeves", "url": "https://www.dragonshield.com/" }]
+    },
+    {
+      "id": "japanese-sleeve",
+      "kind": "sleeve",
+      "label": "Japanese-size card sleeve",
+      "fitWidthMm": 59,
+      "fitHeightMm": 86,
+      "fitsCardIds": ["japanese-tcg"],
+      "verification": "reference",
+      "notes": "Check the packaging because Japanese-size sleeves vary by brand and product line.",
+      "sources": [{ "label": "Dragon Shield card sleeves", "url": "https://www.dragonshield.com/" }]
+    },
+    {
+      "id": "standard-toploader-35pt",
+      "kind": "toploader",
+      "label": "3 × 4 in standard toploader, 35 pt class",
+      "outerWidthIn": 3,
+      "outerHeightIn": 4,
+      "maxThicknessPt": 35,
+      "fitsCardIds": ["standard-tcg", "standard-sports"],
+      "verification": "reference",
+      "notes": "A reference category, not a purchase guarantee. Verify current product packaging and whether the sleeve is included in the fit calculation.",
+      "sources": [{ "label": "Ultra PRO 3 × 4 in toploader reference", "url": "https://ultrapro.com/products/3-inch-x-4-inch-ultra-clear-platinum-toploaders-25ct" }]
+    }
+  ]
+}
