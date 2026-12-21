@@ -33,6 +33,11 @@ GitHub Pages 开启后，默认项目地址为：
 ├── .github/workflows/validate.yml
 └── docs/
     ├── index.html
+    ├── card-sizes.html
+    ├── sleeves.html
+    ├── toploaders.html
+    ├── guide.html
+    ├── data.html
     ├── styles.css
     ├── app.js
     ├── robots.txt

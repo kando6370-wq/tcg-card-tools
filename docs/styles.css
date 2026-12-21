@@ -18,3 +18,17 @@
 .guide-copy strong { color: var(--ink); }
 .guide-copy ol { margin: 4px 0 22px; padding-left: 24px; }
 .guide-copy li { margin: 8px 0; padding-left: 4px; }
+
+.page-hero { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(260px, .75fr); gap: 52px; align-items: end; padding-block: 74px 60px; }
+.seo-section { padding-top: 70px; }
+.seo-copy { max-width: 860px; }
+.seo-copy h2 { margin: 0 0 18px; }
+.seo-copy h3 { margin: 34px 0 10px; font-size: 24px; letter-spacing: -.02em; line-height: 1.15; }
+.seo-copy p { color: var(--muted); font-size: 15px; margin: 0 0 16px; }
+.seo-copy strong { color: var(--ink); }
+.faq-list { margin-top: 22px; }
+.faq-list h3 { margin-top: 25px; }
+.faq-list p { margin-bottom: 17px; }
+.dataset-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.dataset-grid .info-card { min-height: 160px; }
+@media (max-width: 840px) { .page-hero { grid-template-columns: 1fr; gap: 27px; padding-block: 58px 50px; } .dataset-grid { grid-template-columns: 1fr; } }
